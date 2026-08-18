@@ -1,0 +1,10 @@
+{
+    "AA:BB:CC:DD:EE:01": {
+        "node_id": "Salon",
+        "port": "/dev/ttyACM0",
+        "descrip": "USB JTAG/serial debug unit",
+        "vid_pid": "303A:1001",
+        "location": "1-2:1.0",
+        "chip name": "ESP32-C3"
+    }
+}

@@ -1,0 +1,7 @@
+# El proyecto todavía está en fase conceptual.
+# Las dependencias se añadirán cuando comience la implementación.
+
+
+mpremote==1.28.0
+esptool==5.3.1
+pyserial==3.5

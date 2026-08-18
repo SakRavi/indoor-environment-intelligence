@@ -1,0 +1,13 @@
+[2026-08-16 21:58:07] [INFO ] [LOCAL] [CONFIG   ] example_nodes_id.json correctly loaded
+[2026-08-16 21:58:07] [INFO ] [LOCAL] [CONFIG   ] ROUTE: /indoor_environment_intelligence/nodes/local/example_nodes_id.json
+[2026-08-16 21:58:07] [DEBUG] [SYSTEM] [NODES    ] Searching nodes...
+[2026-08-16 21:58:08] [DEBUG] [SYSTEM] [NODES    ] Device detected... 
+[2026-08-16 21:58:08] [INFO ] [SYSTEM] [NODES    ] ====================
+[2026-08-16 21:58:08] [DEBUG] [SYSTEM] [NODES    ] PORT:           /dev/ttyACM0
+[2026-08-16 21:58:08] [DEBUG] [SYSTEM] [NODES    ] DESCRIPTION:    USB JTAG/serial debug unit
+[2026-08-16 21:58:08] [DEBUG] [SYSTEM] [NODES    ] VID_PID:        303A:1001
+[2026-08-16 21:58:08] [DEBUG] [SYSTEM] [NODES    ] SERIAL:         AA:BB:CC:DD:EE:01
+[2026-08-16 21:58:08] [DEBUG] [SYSTEM] [NODES    ] LOCATION:       1-2:1.0
+[2026-08-16 21:58:08] [DEBUG] [SYSTEM] [NODES    ] CHIP_NAME:      ESP32-C3
+[2026-08-16 21:58:08] [DEBUG] [SYSTEM] [NODES    ] NODE_ID:        Salon
+[2026-08-16 21:58:08] [INFO ] [SYSTEM] [NODES    ] ====================
